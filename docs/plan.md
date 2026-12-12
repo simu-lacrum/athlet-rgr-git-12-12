@@ -9,3 +9,13 @@
 5. Оформление заказа с проверкой остатков, история заказов и допустимая отмена.
 6. Рабочее место менеджера: товары, фотографии и смена статусов заказов.
 7. Отчёты за период: выручка по дням, статусы, топ товаров и выгрузка CSV.
+
+## Выбранный стек
+
+- Интерфейс: React, TypeScript, Vite, React Router.
+- Сервер: Python, Django, Django REST Framework.
+- Вход: JWT и SimpleJWT.
+- Данные: SQLite для разработки; PostgreSQL при развёртывании.
+- Графики: Recharts. Работа с изображениями: Pillow.
+- Проверки: Django TestCase и APITestCase, Vitest и React Testing Library.
+- Контроль версий и публикация: Git, GitHub.
